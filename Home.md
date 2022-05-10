@@ -1,4 +1,10 @@
+## Live Link
+Not Deployed Yet.
+
+
 ## Readme
+https://github.com/YinYang117/Hero-Builder/wiki/README.md
+
 
 ## Frontend Routes
 https://github.com/YinYang117/Hero-Builder/wiki/Frontend-Routes
