@@ -1,51 +1,38 @@
-Splash
-This route renders the landing page of the app. Unless a user is logged in, this is the only page accessible. Users can sign up, log in, or log in as a demo user from this page.
+## Splash
+![Screenshot 2022-05-09 215949](https://user-images.githubusercontent.com/87918997/167540013-d96ae6f2-5036-4476-baa5-8134bfdb75e6.png)
 
-GET /
-Auth/Users
-Users can sign up, log in, or log in as demo user.
+<br>
+## Hero Selection
+![Screenshot 2022-05-09 131933](https://user-images.githubusercontent.com/87918997/167539114-bcfe2185-414b-4927-891c-aad31da5b100.png)
 
-GET /signup
-POST /signup
-GET /login
-POST /login
-Projects
-GET /projects : get a list of all projects you are on
-GET /projects/:projectId: get details about a specific project
-POST /projects: add a new project
-PUT /projects/:projectId: edit details of a project
-DELETE /projects/:projectId: delete a project, including all associated records
-To-do Lists
-GET /lists: of all lists you are on (BONUS?)
-GET /lists/:listId: get details about a specific list
-POST /lists: add a new list
-PUT /lists/:listId: edit details of a list
-DELETE /lists/:listId: delete a list, including all associated records
-Tasks
-GET /tasks : get a task of all tasks you are on (BONUS?)
-GET /tasks/:taskId: get details about a specific task
-POST /tasks: add a new task
-PUT /tasks/:taskId: edit details of a task
-DELETE /tasks/:taskId: delete a task
-Messages
-GET /messages: get all messages for a project
-POST /messages: add a new message
-PUT /messages/:messageId: edit details of a message
-DELETE /messages/:messageId: delete a message
-Comments
-GET /comments/:commentId: get details about a specific comment
-POST /comments: add a new comment
-PUT /comments/:commentId: edit details of a comment
-DELETE /comments/:commentId: delete a comment
-Assignments
-GET /assignments: get all assignments for a specific user
-GET /assignments/:assignmentId: get details about a specific assignment
-POST /assignments: add a new assignment
-PUT /assignments/:assignmentId: edit details of an assignment
-DELETE /assignments/:assignmentId: delete an assignment
-Project Memberships
-GET /memberships: get all memberships for a specific user
-GET /memberships/:membershipId: get details about a specific membership
-POST /memberships: add a new membership
-PUT /memberships/:membershipId: edit details of an membership
-DELETE /memberships/:membershipId: delete an membership
+
+<br>
+## Hero Details
+![Screenshot 2022-05-09 1403282](https://user-images.githubusercontent.com/87918997/167539250-0bc712ef-5ac5-43f8-bbfb-703a4ca0402b.png)
+
+
+
+<br>
+## Hero Details V2
+![Screenshot 2022-05-09 131725](https://user-images.githubusercontent.com/87918997/167539320-960f07a9-d48e-4b08-b242-8da441945d77.png)
+
+
+
+<br>
+## Abilities
+![passives-ui](https://user-images.githubusercontent.com/87918997/167539390-f7a337f7-a601-44eb-9b2b-02addefda11f.jpg)
+
+
+
+<br>
+## Abilities V2
+![Screenshot 2022-05-09 140501](https://user-images.githubusercontent.com/87918997/167539434-7dcaea2c-5523-4f0e-b8e0-9df6a3696e69.png)
+
+
+<br>
+## Hero Details V3
+![Screenshot 2022-05-09 140523](https://user-images.githubusercontent.com/87918997/167539479-61e8cb16-a9dd-4487-963a-199db60e2240.png)
+
+
+
+
