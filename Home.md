@@ -10,6 +10,10 @@ https://github.com/YinYang117/Hero-Builder/wiki/README.md
 https://github.com/YinYang117/Hero-Builder/wiki/User-Stories
 
 
+## WireFrames
+https://github.com/YinYang117/Hero-Builder/wiki/Wireframes
+
+
 ## Frontend Routes
 https://github.com/YinYang117/Hero-Builder/wiki/Frontend-Routes
 
