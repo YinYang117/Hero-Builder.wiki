@@ -38,8 +38,7 @@
 ## Abilities
 
 
-
-![Screenshot 2022-05-09 140756](https://user-images.githubusercontent.com/87918997/167540546-97a713e0-102f-4f2a-a78e-2598e0baaaf8.png)
+![passives-ui](https://user-images.githubusercontent.com/87918997/167540834-531975c9-237b-46ad-8036-812b31256d5b.jpg)
 
 
 
@@ -51,9 +50,16 @@
 
 
 
-## Hero Details V3
+## Abilities Details V3
 
 
 
 ![Screenshot 2022-05-09 140523](https://user-images.githubusercontent.com/87918997/167540587-ecdbba45-0e03-42ad-8444-4f89c298add8.png)
 
+
+## Abilities Technical
+
+
+
+
+![Screenshot 2022-05-09 140756](https://user-images.githubusercontent.com/87918997/167540546-97a713e0-102f-4f2a-a78e-2598e0baaaf8.png)
