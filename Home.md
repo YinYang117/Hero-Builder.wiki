@@ -6,6 +6,10 @@ Not Deployed Yet.
 https://github.com/YinYang117/Hero-Builder/wiki/README.md
 
 
+## User Stories
+https://github.com/YinYang117/Hero-Builder/wiki/User-Stories
+
+
 ## Frontend Routes
 https://github.com/YinYang117/Hero-Builder/wiki/Frontend-Routes
 
