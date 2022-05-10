@@ -1,3 +1,1 @@
-# Hero Builder!
-
-Hero Builder is a unique site where you can build custom Heros with amazing combinations of abilities. Users can pick from a few base models of heros. Then, customize their stats to their liking. After the base hero has been statted out, Users can then pick from a wide range of abilities to add to their hero. If the existing abilities arent quite fulfilling that specific need, you can create your own custom abilities as well!
+arst
