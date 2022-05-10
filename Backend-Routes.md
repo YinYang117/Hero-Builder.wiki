@@ -27,7 +27,7 @@ each route should be proceeded with '/api'
 * `/heros/`
 'GET' gets all a user's Heros
 * `/heros/:id`
-'GET' gets a user's Hero by ID
+'GET' get a Hero by ID
 * `/heros/`
 'POST' creates a new Hero
 * `/heros/:id`
