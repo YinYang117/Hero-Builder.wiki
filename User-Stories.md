@@ -1,45 +1,20 @@
-
 # Users
-C: As a new user, I'd like to be able to sign up for an account so that I can start organizing myself and my team.
-R: As a current user, I want to be able to see other members of my team so that I know who all is seeing what's on the project boards.
-U: As a current user, I want to be able to update my account information should my name or job title change.
 
-# Projects
-As a current user, logged-in user...
+* C: As a new user, I'd like to be able to sign up for an account so that I can start making my own collection on the site.
+* R: As a current user, I want to be able to return to my account so that I can pick up where I left off.
 
-C: I want to be able to create a project so that I can organize messaging and to-dos related to that project.
-R: I want for myself and others to be able to see relevant projects.
-U: I want to be able to update the details of a project should circumstances change.
-D: I want to be able to delete a project if we're done with it or it's no longer needed.
+# Heros
+As a current and logged in user...
 
-# To-do Lists
-As a current user, logged-in user...
+C: I want to be able to create a Hero for my collection, giving them custom stats and picking their base image.
+R: I want to be able to see my heros that I've made.
+U: I want to be able to update the details of my Heros.
+D: I want to be able to delete Heros I no longer want.
 
-C: I want to be able to organize my team's tasks into lists based on a project.
-R: I want my team members to be able to see the to-do lists so we can collaborate.
-U: I want to be able to update my lists should I make a typo or need to clarify.
-D: I want to be able to remove lists that are no longer relevant.
+# Abilities
+As a current and logged in user...
 
-# To-dos
-As a current user, logged-in user...
-
-C: I want to be able to create to-dos on a list so that the team can stay on top of deadlines and tasks
-R: I want the team to be able to see what tasks will need to be completed so that we can stay on deadline
-U: I want to be able to update my to-dos should the needs of the project change
-D: I want to be able to remove to-dos that are no longer needed.
-
-# Messages
-As a current user, logged-in user...
-
-C: I want to be able to send a message about a project to all the relevant members on that project.
-R: I'd like to see what my team members send about the project, so that we can all stay on the same page.
-U: I want to be able to clarify or edit my message should it cause confusion.
-D: I would like to be able to delete any of my messages if they're no longer needed.
-
-# Comments
-As a current user, logged-in user...
-
-C: I'd like to be able to comment on a message to share my thoughts.
-R: I would like to see what others say in response to a message.
-U: I want to be able to update a comment should I need to clarify or edit.
-D: I need to be able to delete any comments that are no longer relevant.
+C: I want to be able to create new Abilities for my heros to use.
+R: I want to see all the Abilities availible so that I can pick from all of them.
+U: I want to be able to update all my Abilities so that I can change them.
+D: I want to be able to delete Abilities that I dont want or need.
