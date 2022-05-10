@@ -22,7 +22,7 @@ each route should be proceeded with '/api'
 
 
 ## Heros
-`* /heros/all`
+* `* /heros/all`
 'GET' gets all Heros. Site Admin only
 `* /heros/`
 'GET' gets all a user's Heros
