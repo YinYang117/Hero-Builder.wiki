@@ -1,2 +1,3 @@
-Database Schema
-![Screenshot 2022-05-09 171445](https://user-images.githubusercontent.com/87918997/167535444-0224e8bc-71ef-4be3-9b57-303474f72941.png)
+# Database Schema
+![Database Schema](https://user-images.githubusercontent.com/87918997/167717144-241d1ba6-6934-4e97-9af3-038b979d0249.PNG)
+
