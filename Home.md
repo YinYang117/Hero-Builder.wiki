@@ -1,5 +1,7 @@
 ## Readme
 
+## Frontend Routes
+https://github.com/YinYang117/Hero-Builder/wiki/Frontend-Routes
 
 
 ## Backend Routes
