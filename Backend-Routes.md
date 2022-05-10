@@ -22,30 +22,30 @@ each route should be proceeded with '/api'
 
 
 ## Heros
-* `* /heros/all`
+* `/heros/all`
 'GET' gets all Heros. Site Admin only
-`* /heros/`
+* `/heros/`
 'GET' gets all a user's Heros
-`* /heros/:id`
+* `/heros/:id`
 'GET' gets a user's Hero by ID
-`* /heros/`
+* `/heros/`
 'POST' creates a new Hero
-`* /heros/:id`
+* `/heros/:id`
 'PUT' edits a user's Hero
-`* /heros/:id`
+* `/heros/:id`
 'DELETE' Delete a user's Hero
 
 ## Abilities
-`* /abilities/all`
+* `/abilities/all`
 'GET' gets all Abilities. Site Admin only
-`* /abilities/`
+* `/abilities/`
 'GET' gets all a user's Abilities
-`* /abilities/:id`
+* `/abilities/:id`
 'GET' gets a user's Ability by ID
-`* /abilities/`
+* `/abilities/`
 'POST' creates a new Ability
-`* /abilities/:id`
+* `/abilities/:id`
 'PUT' edits a user's Ability
-`* /abilities/:id`
+* `/abilities/:id`
 'DELETE' Delete a user's Ability
 
