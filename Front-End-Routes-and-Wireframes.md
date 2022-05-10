@@ -1,12 +1,12 @@
-# Splash
+## Splash
 <br>
 ![Screenshot 2022-05-09 215949](https://user-images.githubusercontent.com/87918997/167540013-d96ae6f2-5036-4476-baa5-8134bfdb75e6.png)
 <br>
-# Hero Selection
+## Hero Selection
 <br>
 ![Screenshot 2022-05-09 131933](https://user-images.githubusercontent.com/87918997/167540345-af08c37d-a94c-4096-b2bb-f6f9d91576aa.png)
 <br>
-# Hero Details
+## Hero Details
 <br>
 ![Screenshot 2022-05-09 140328](https://user-images.githubusercontent.com/87918997/167540442-c5d0d8f6-b7b6-4e4a-84d2-5cf6f6f0d15d.png)
 <br>
