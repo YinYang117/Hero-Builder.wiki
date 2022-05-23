@@ -52,10 +52,10 @@ each route should be proceeded with '/api'
 ## Hero Abilities
 * `/hero_abil/all`
 'GET' gets all Abilities. Site Admin only
-* `/abilities/:id`
+* `/hero_abil/:id`
 'GET' gets all a Hero's Abilities
-* `/abilities/:id`
+* `/hero_abil/:id`
 'POST' adds an Ability to a Hero
-* `/abilities/:id`
+* `/hero_abil/:id`
 'DELETE' remove an Ability from a Hero
 
