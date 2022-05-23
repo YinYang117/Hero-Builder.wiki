@@ -49,3 +49,13 @@ each route should be proceeded with '/api'
 * `/abilities/:id`
 'DELETE' Delete a user's Ability
 
+## Hero Abilities
+* `/hero_abil/all`
+'GET' gets all Abilities. Site Admin only
+* `/abilities/:id`
+'GET' gets all a Hero's Abilities
+* `/abilities/:id`
+'POST' adds an Ability to a Hero
+* `/abilities/:id`
+'DELETE' remove an Ability from a Hero
+
