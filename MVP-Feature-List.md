@@ -5,7 +5,6 @@
 * Users can sign up, log-in, and log out.
 * Users will have a demo account to log-in and try out the site.
 * Demo will have seeded Heros and Abilities
-* Upon creation, new Users will have an option for the same seeded Heros and Abilities that Demo user has
 * Logged-in users are redirected to their home page, which has options to view all Heros and all Abilities
 * Logged out users will only have access to the main splash page. They must log in, register, or use the demo to see anything else.
 
@@ -22,5 +21,11 @@
 * Logged-in users can view their Abilities
 * Logged-in users can edit their Abilities
 * Logged-in users can delete their Abilities
+
+## 4. Hero Abilities
+* Logged-in users with a Hero selected (not in edit mode) and an Ability selected (not in edit mode) will be able to add that ability to that Hero
+if the Hero doesn't already have that Ability and has 5 or less Abilities
+* Logged-in users with a Hero selected (not in edit mode) can see any Abilities currently equiped.
+* Logged-in users with a Hero selected (not in edit mode) can remove any Abilities currently equiped.
 
 
